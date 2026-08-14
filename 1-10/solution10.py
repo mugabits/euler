@@ -1,7 +1,14 @@
 #!/usr/bin/env python3
 
-"""
-The sum of the primes below 10 is 2 + 3 + 5 + 7 = 17.
+"""Project Euler Problem 10: https://projecteuler.net/problem=10"""
 
-Find the sum of all the primes below two million.
-"""
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from python_solutions import solve
+
+
+if __name__ == "__main__":
+    print(solve(10))

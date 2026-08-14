@@ -1,52 +1,106 @@
-## Problem definitions
+# Problem index
 
-1. Find the sum of all the multiples of 3 or 5 below 1000. 
-  Solutions: [python][solution1py] [javascript][solution1js]
-2. By considering the terms in the Fibonacci sequence whose values do not exceed four million, find the sum of the even-valued terms.
-  Solutions: [python][solution2py] [javascript][solution2js]
-3. What is the largest prime factor of the number 600851475143 ? 
-  Solutions : [python][solution3py] [javascript][solution3js]
-4. Find the largest palindrome made from the product of two 3-digit numbers.
-  Solutions : [python][solution4py] [javascript][solution4js]
-5. What is the smallest positive number that is evenly divisible by all of the numbers from 1 to 20?
-  Solutions : [python][solution5py] [javascript][solution5js]
-6. Find the largest palindrome made from the product of two 3-digit numbers.
-  Solutions : [python][solution6py] [javascript][solution6js]
-7. What is the 10,001st prime number?
-  Solutions : [python][solution7py] [javascript][solution7js]
-8. Find the thirteen adjacent digits in the 1000-digit number that have the greatest product
-  Solutions : [python][solution8py] [javascript][solution8js]
-9. Find the product abc of Pythagorean triplet that adds to 1000.
-  Solutions : [python][solution9py] [javascript][solution9js]
-10. Find the sum of all the primes below two million.
-  Solutions : [python][solution10py] [javascript][solution10js]
+Every row links to the original problem and to this repository's Python and JavaScript entry points.
 
-[solution1py]: http://github.com/jmugz3/euler/blob/master/1-10/solution1.py
-[solution1js]: http://github.com/jmugz3/euler/blob/master/1-10/solution1.js
-
-[solution2py]: http://github.com/jmugz3/euler/blob/master/1-10/solution2.py
-[solution2js]: http://github.com/jmugz3/euler/blob/master/1-10/solution2.js
-
-[solution3py]: http://github.com/jmugz3/euler/blob/master/1-10/solution3.py
-[solution3js]: http://github.com/jmugz3/euler/blob/master/1-10/solution3.js
-
-[solution4py]: http://github.com/jmugz3/euler/blob/master/1-10/solution4.py
-[solution4js]: http://github.com/jmugz3/euler/blob/master/1-10/solution4.js
-
-[solution5py]: http://github.com/jmugz3/euler/blob/master/1-10/solution5.py
-[solution5js]: http://github.com/jmugz3/euler/blob/master/1-10/solution5.js
-
-[solution6py]: http://github.com/jmugz3/euler/blob/master/1-10/solution6.py
-[solution6js]: http://github.com/jmugz3/euler/blob/master/1-10/solution6.js
-
-[solution7py]: http://github.com/jmugz3/euler/blob/master/1-10/solution7.py
-[solution7js]: http://github.com/jmugz3/euler/blob/master/1-10/solution7.js
-
-[solution8py]: http://github.com/jmugz3/euler/blob/master/1-10/solution8.py
-[solution8js]: http://github.com/jmugz3/euler/blob/master/1-10/solution8.js
-
-[solution9py]: http://github.com/jmugz3/euler/blob/master/1-10/solution9.py
-[solution9js]: http://github.com/jmugz3/euler/blob/master/1-10/solution9.js
-
-[solution10py]: http://github.com/jmugz3/euler/blob/master/1-10/solution10.py
-[solution10js]: http://github.com/jmugz3/euler/blob/master/1-10/solution10.js
+| # | Problem | Python | JavaScript |
+|---:|---|---|---|
+| 1 | [Multiples of 3 or 5](https://projecteuler.net/problem=1) | [solution](1-10/solution1.py) | [solution](1-10/solution1.js) |
+| 2 | [Even Fibonacci Numbers](https://projecteuler.net/problem=2) | [solution](1-10/solution2.py) | [solution](1-10/solution2.js) |
+| 3 | [Largest Prime Factor](https://projecteuler.net/problem=3) | [solution](1-10/solution3.py) | [solution](1-10/solution3.js) |
+| 4 | [Largest Palindrome Product](https://projecteuler.net/problem=4) | [solution](1-10/solution4.py) | [solution](1-10/solution4.js) |
+| 5 | [Smallest Multiple](https://projecteuler.net/problem=5) | [solution](1-10/solution5.py) | [solution](1-10/solution5.js) |
+| 6 | [Sum Square Difference](https://projecteuler.net/problem=6) | [solution](1-10/solution6.py) | [solution](1-10/solution6.js) |
+| 7 | [10,001st Prime](https://projecteuler.net/problem=7) | [solution](1-10/solution7.py) | [solution](1-10/solution7.js) |
+| 8 | [Largest Product in a Series](https://projecteuler.net/problem=8) | [solution](1-10/solution8.py) | [solution](1-10/solution8.js) |
+| 9 | [Special Pythagorean Triplet](https://projecteuler.net/problem=9) | [solution](1-10/solution9.py) | [solution](1-10/solution9.js) |
+| 10 | [Summation of Primes](https://projecteuler.net/problem=10) | [solution](1-10/solution10.py) | [solution](1-10/solution10.js) |
+| 11 | [Largest Product in a Grid](https://projecteuler.net/problem=11) | [solution](11-20/solution11.py) | [solution](11-20/solution11.js) |
+| 12 | [Highly Divisible Triangular Number](https://projecteuler.net/problem=12) | [solution](11-20/solution12.py) | [solution](11-20/solution12.js) |
+| 13 | [Large Sum](https://projecteuler.net/problem=13) | [solution](11-20/solution13.py) | [solution](11-20/solution13.js) |
+| 14 | [Longest Collatz Sequence](https://projecteuler.net/problem=14) | [solution](11-20/solution14.py) | [solution](11-20/solution14.js) |
+| 15 | [Lattice Paths](https://projecteuler.net/problem=15) | [solution](11-20/solution15.py) | [solution](11-20/solution15.js) |
+| 16 | [Power Digit Sum](https://projecteuler.net/problem=16) | [solution](11-20/solution16.py) | [solution](11-20/solution16.js) |
+| 17 | [Number Letter Counts](https://projecteuler.net/problem=17) | [solution](11-20/solution17.py) | [solution](11-20/solution17.js) |
+| 18 | [Maximum Path Sum I](https://projecteuler.net/problem=18) | [solution](11-20/solution18.py) | [solution](11-20/solution18.js) |
+| 19 | [Counting Sundays](https://projecteuler.net/problem=19) | [solution](11-20/solution19.py) | [solution](11-20/solution19.js) |
+| 20 | [Factorial Digit Sum](https://projecteuler.net/problem=20) | [solution](11-20/solution20.py) | [solution](11-20/solution20.js) |
+| 21 | [Amicable Numbers](https://projecteuler.net/problem=21) | [solution](21-30/solution21.py) | [solution](21-30/solution21.js) |
+| 22 | [Names Scores](https://projecteuler.net/problem=22) | [solution](21-30/solution22.py) | [solution](21-30/solution22.js) |
+| 23 | [Non-Abundant Sums](https://projecteuler.net/problem=23) | [solution](21-30/solution23.py) | [solution](21-30/solution23.js) |
+| 24 | [Lexicographic Permutations](https://projecteuler.net/problem=24) | [solution](21-30/solution24.py) | [solution](21-30/solution24.js) |
+| 25 | [1000-digit Fibonacci Number](https://projecteuler.net/problem=25) | [solution](21-30/solution25.py) | [solution](21-30/solution25.js) |
+| 26 | [Reciprocal Cycles](https://projecteuler.net/problem=26) | [solution](21-30/solution26.py) | [solution](21-30/solution26.js) |
+| 27 | [Quadratic Primes](https://projecteuler.net/problem=27) | [solution](21-30/solution27.py) | [solution](21-30/solution27.js) |
+| 28 | [Number Spiral Diagonals](https://projecteuler.net/problem=28) | [solution](21-30/solution28.py) | [solution](21-30/solution28.js) |
+| 29 | [Distinct Powers](https://projecteuler.net/problem=29) | [solution](21-30/solution29.py) | [solution](21-30/solution29.js) |
+| 30 | [Digit Fifth Powers](https://projecteuler.net/problem=30) | [solution](21-30/solution30.py) | [solution](21-30/solution30.js) |
+| 31 | [Coin Sums](https://projecteuler.net/problem=31) | [solution](31-40/solution31.py) | [solution](31-40/solution31.js) |
+| 32 | [Pandigital Products](https://projecteuler.net/problem=32) | [solution](31-40/solution32.py) | [solution](31-40/solution32.js) |
+| 33 | [Digit Cancelling Fractions](https://projecteuler.net/problem=33) | [solution](31-40/solution33.py) | [solution](31-40/solution33.js) |
+| 34 | [Digit Factorials](https://projecteuler.net/problem=34) | [solution](31-40/solution34.py) | [solution](31-40/solution34.js) |
+| 35 | [Circular Primes](https://projecteuler.net/problem=35) | [solution](31-40/solution35.py) | [solution](31-40/solution35.js) |
+| 36 | [Double-base Palindromes](https://projecteuler.net/problem=36) | [solution](31-40/solution36.py) | [solution](31-40/solution36.js) |
+| 37 | [Truncatable Primes](https://projecteuler.net/problem=37) | [solution](31-40/solution37.py) | [solution](31-40/solution37.js) |
+| 38 | [Pandigital Multiples](https://projecteuler.net/problem=38) | [solution](31-40/solution38.py) | [solution](31-40/solution38.js) |
+| 39 | [Integer Right Triangles](https://projecteuler.net/problem=39) | [solution](31-40/solution39.py) | [solution](31-40/solution39.js) |
+| 40 | [Champernowne's Constant](https://projecteuler.net/problem=40) | [solution](31-40/solution40.py) | [solution](31-40/solution40.js) |
+| 41 | [Pandigital Prime](https://projecteuler.net/problem=41) | [solution](41-50/solution41.py) | [solution](41-50/solution41.js) |
+| 42 | [Coded Triangle Numbers](https://projecteuler.net/problem=42) | [solution](41-50/solution42.py) | [solution](41-50/solution42.js) |
+| 43 | [Sub-string Divisibility](https://projecteuler.net/problem=43) | [solution](41-50/solution43.py) | [solution](41-50/solution43.js) |
+| 44 | [Pentagon Numbers](https://projecteuler.net/problem=44) | [solution](41-50/solution44.py) | [solution](41-50/solution44.js) |
+| 45 | [Triangular, Pentagonal, and Hexagonal](https://projecteuler.net/problem=45) | [solution](41-50/solution45.py) | [solution](41-50/solution45.js) |
+| 46 | [Goldbach's Other Conjecture](https://projecteuler.net/problem=46) | [solution](41-50/solution46.py) | [solution](41-50/solution46.js) |
+| 47 | [Distinct Primes Factors](https://projecteuler.net/problem=47) | [solution](41-50/solution47.py) | [solution](41-50/solution47.js) |
+| 48 | [Self Powers](https://projecteuler.net/problem=48) | [solution](41-50/solution48.py) | [solution](41-50/solution48.js) |
+| 49 | [Prime Permutations](https://projecteuler.net/problem=49) | [solution](41-50/solution49.py) | [solution](41-50/solution49.js) |
+| 50 | [Consecutive Prime Sum](https://projecteuler.net/problem=50) | [solution](41-50/solution50.py) | [solution](41-50/solution50.js) |
+| 51 | [Prime Digit Replacements](https://projecteuler.net/problem=51) | [solution](51-60/solution51.py) | [solution](51-60/solution51.js) |
+| 52 | [Permuted Multiples](https://projecteuler.net/problem=52) | [solution](51-60/solution52.py) | [solution](51-60/solution52.js) |
+| 53 | [Combinatoric Selections](https://projecteuler.net/problem=53) | [solution](51-60/solution53.py) | [solution](51-60/solution53.js) |
+| 54 | [Poker Hands](https://projecteuler.net/problem=54) | [solution](51-60/solution54.py) | [solution](51-60/solution54.js) |
+| 55 | [Lychrel Numbers](https://projecteuler.net/problem=55) | [solution](51-60/solution55.py) | [solution](51-60/solution55.js) |
+| 56 | [Powerful Digit Sum](https://projecteuler.net/problem=56) | [solution](51-60/solution56.py) | [solution](51-60/solution56.js) |
+| 57 | [Square Root Convergents](https://projecteuler.net/problem=57) | [solution](51-60/solution57.py) | [solution](51-60/solution57.js) |
+| 58 | [Spiral Primes](https://projecteuler.net/problem=58) | [solution](51-60/solution58.py) | [solution](51-60/solution58.js) |
+| 59 | [XOR Decryption](https://projecteuler.net/problem=59) | [solution](51-60/solution59.py) | [solution](51-60/solution59.js) |
+| 60 | [Prime Pair Sets](https://projecteuler.net/problem=60) | [solution](51-60/solution60.py) | [solution](51-60/solution60.js) |
+| 61 | [Cyclical Figurate Numbers](https://projecteuler.net/problem=61) | [solution](61-70/solution61.py) | [solution](61-70/solution61.js) |
+| 62 | [Cubic Permutations](https://projecteuler.net/problem=62) | [solution](61-70/solution62.py) | [solution](61-70/solution62.js) |
+| 63 | [Powerful Digit Counts](https://projecteuler.net/problem=63) | [solution](61-70/solution63.py) | [solution](61-70/solution63.js) |
+| 64 | [Odd Period Square Roots](https://projecteuler.net/problem=64) | [solution](61-70/solution64.py) | [solution](61-70/solution64.js) |
+| 65 | [Convergents of e](https://projecteuler.net/problem=65) | [solution](61-70/solution65.py) | [solution](61-70/solution65.js) |
+| 66 | [Diophantine Equation](https://projecteuler.net/problem=66) | [solution](61-70/solution66.py) | [solution](61-70/solution66.js) |
+| 67 | [Maximum Path Sum II](https://projecteuler.net/problem=67) | [solution](61-70/solution67.py) | [solution](61-70/solution67.js) |
+| 68 | [Magic 5-gon Ring](https://projecteuler.net/problem=68) | [solution](61-70/solution68.py) | [solution](61-70/solution68.js) |
+| 69 | [Totient Maximum](https://projecteuler.net/problem=69) | [solution](61-70/solution69.py) | [solution](61-70/solution69.js) |
+| 70 | [Totient Permutation](https://projecteuler.net/problem=70) | [solution](61-70/solution70.py) | [solution](61-70/solution70.js) |
+| 71 | [Ordered Fractions](https://projecteuler.net/problem=71) | [solution](71-80/solution71.py) | [solution](71-80/solution71.js) |
+| 72 | [Counting Fractions](https://projecteuler.net/problem=72) | [solution](71-80/solution72.py) | [solution](71-80/solution72.js) |
+| 73 | [Counting Fractions in a Range](https://projecteuler.net/problem=73) | [solution](71-80/solution73.py) | [solution](71-80/solution73.js) |
+| 74 | [Digit Factorial Chains](https://projecteuler.net/problem=74) | [solution](71-80/solution74.py) | [solution](71-80/solution74.js) |
+| 75 | [Singular Integer Right Triangles](https://projecteuler.net/problem=75) | [solution](71-80/solution75.py) | [solution](71-80/solution75.js) |
+| 76 | [Counting Summations](https://projecteuler.net/problem=76) | [solution](71-80/solution76.py) | [solution](71-80/solution76.js) |
+| 77 | [Prime Summations](https://projecteuler.net/problem=77) | [solution](71-80/solution77.py) | [solution](71-80/solution77.js) |
+| 78 | [Coin Partitions](https://projecteuler.net/problem=78) | [solution](71-80/solution78.py) | [solution](71-80/solution78.js) |
+| 79 | [Passcode Derivation](https://projecteuler.net/problem=79) | [solution](71-80/solution79.py) | [solution](71-80/solution79.js) |
+| 80 | [Square Root Digital Expansion](https://projecteuler.net/problem=80) | [solution](71-80/solution80.py) | [solution](71-80/solution80.js) |
+| 81 | [Path Sum: Two Ways](https://projecteuler.net/problem=81) | [solution](81-90/solution81.py) | [solution](81-90/solution81.js) |
+| 82 | [Path Sum: Three Ways](https://projecteuler.net/problem=82) | [solution](81-90/solution82.py) | [solution](81-90/solution82.js) |
+| 83 | [Path Sum: Four Ways](https://projecteuler.net/problem=83) | [solution](81-90/solution83.py) | [solution](81-90/solution83.js) |
+| 84 | [Monopoly Odds](https://projecteuler.net/problem=84) | [solution](81-90/solution84.py) | [solution](81-90/solution84.js) |
+| 85 | [Counting Rectangles](https://projecteuler.net/problem=85) | [solution](81-90/solution85.py) | [solution](81-90/solution85.js) |
+| 86 | [Cuboid Route](https://projecteuler.net/problem=86) | [solution](81-90/solution86.py) | [solution](81-90/solution86.js) |
+| 87 | [Prime Power Triples](https://projecteuler.net/problem=87) | [solution](81-90/solution87.py) | [solution](81-90/solution87.js) |
+| 88 | [Product-Sum Numbers](https://projecteuler.net/problem=88) | [solution](81-90/solution88.py) | [solution](81-90/solution88.js) |
+| 89 | [Roman Numerals](https://projecteuler.net/problem=89) | [solution](81-90/solution89.py) | [solution](81-90/solution89.js) |
+| 90 | [Cube Digit Pairs](https://projecteuler.net/problem=90) | [solution](81-90/solution90.py) | [solution](81-90/solution90.js) |
+| 91 | [Right Triangles with Integer Coordinates](https://projecteuler.net/problem=91) | [solution](91-100/solution91.py) | [solution](91-100/solution91.js) |
+| 92 | [Square Digit Chains](https://projecteuler.net/problem=92) | [solution](91-100/solution92.py) | [solution](91-100/solution92.js) |
+| 93 | [Arithmetic Expressions](https://projecteuler.net/problem=93) | [solution](91-100/solution93.py) | [solution](91-100/solution93.js) |
+| 94 | [Almost Equilateral Triangles](https://projecteuler.net/problem=94) | [solution](91-100/solution94.py) | [solution](91-100/solution94.js) |
+| 95 | [Amicable Chains](https://projecteuler.net/problem=95) | [solution](91-100/solution95.py) | [solution](91-100/solution95.js) |
+| 96 | [Su Doku](https://projecteuler.net/problem=96) | [solution](91-100/solution96.py) | [solution](91-100/solution96.js) |
+| 97 | [Large Non-Mersenne Prime](https://projecteuler.net/problem=97) | [solution](91-100/solution97.py) | [solution](91-100/solution97.js) |
+| 98 | [Anagramic Squares](https://projecteuler.net/problem=98) | [solution](91-100/solution98.py) | [solution](91-100/solution98.js) |
+| 99 | [Largest Exponential](https://projecteuler.net/problem=99) | [solution](91-100/solution99.py) | [solution](91-100/solution99.js) |
+| 100 | [Arranged Probability](https://projecteuler.net/problem=100) | [solution](91-100/solution100.py) | [solution](91-100/solution100.js) |

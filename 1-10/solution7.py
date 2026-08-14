@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
 
-"""
-By listing the first six prime numbers: 2, 3, 5, 7, 11, and 13,
-we can see that the 6th prime is 13.
+"""Project Euler Problem 7: https://projecteuler.net/problem=7"""
 
-What is the 10,001st prime number?
+from pathlib import Path
+import sys
 
-https://projecteuler.net/problem=7
-"""
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from python_solutions import solve
+
+
+if __name__ == "__main__":
+    print(solve(7))

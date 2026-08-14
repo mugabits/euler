@@ -1,17 +1,14 @@
 #!/usr/bin/env python3
 
-"""
-The sum of the squares of the first ten natural numbers is,
+"""Project Euler Problem 6: https://projecteuler.net/problem=6"""
 
-12 + 22 + ... + 102 = 385
-The square of the sum of the first ten natural numbers is,
+from pathlib import Path
+import sys
 
-(1 + 2 + ... + 10)2 = 552 = 3025
-Hence the difference between the sum of the squares of the first ten natural
-numbers and the square of the sum is 3025 − 385 = 2640.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-Find the difference between the sum of the squares of the first one hundred
-natural numbers and the square of the sum.
+from python_solutions import solve
 
-https://projecteuler.net/problem=6
-"""
+
+if __name__ == "__main__":
+    print(solve(6))

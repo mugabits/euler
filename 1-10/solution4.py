@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 
-"""
-A palindromic number reads the same both ways.
-The largest palindrome made from the product of two 2-digit
-numbers is 9009 = 91 × 99.
+"""Project Euler Problem 4: https://projecteuler.net/problem=4"""
 
-Find the largest palindrome made from the product of two 3-digit numbers.
+from pathlib import Path
+import sys
 
-https://projecteuler.net/problem=4
-"""
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from python_solutions import solve
+
+
+if __name__ == "__main__":
+    print(solve(4))
